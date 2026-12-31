@@ -7,7 +7,7 @@
 [简体中文](README.zh-CN.md) | English
 
 ## 🧑‍🎓 About Me
-- I am a junior undergraduate majoring in Data Science and Big Data Technology at the School of Mathematics, Physics and Artificial Intelligence, China University of Petroleum-Beijing at Karamay.
+- I am a junior undergraduate majoring in Data Science and Big Data Technology at the College of Mathematics, Physics and Artificial Intelligence, China University of Petroleum-Beijing at Karamay.
 - I value freedom and follow my own convictions, focusing on things I genuinely find meaningful.
 - I strive to understand things from first principles, pursuing pure, curiosity-driven research beyond just publishing papers.
 - I enjoy deep reflection and exploring philosophical questions.
@@ -36,7 +36,7 @@
 - [amazon-games-mining](https://github.com/blossom-rt/amazon-games-mining): End-to-end data mining on Amazon Video Games reviews, covering data governance, association rules, rating prediction, product clustering, interpretability, and an interactive dashboard
 
 ## 📫 Contact
-- Email: blossom.rabbit22@gmail.com
-- Personal Website: [blossom-rt.github.io](https://blossom-rt.github.io/) *(Under construction)*
+- Email: blossom.rabbit22@gmail.com 
+- Personal Website: [blossom-rt.github.io](https://blossom-rt.github.io/) 
 
 > Feel free to reach out for academic discussion or potential collaboration.
